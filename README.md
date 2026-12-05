@@ -1,3 +1,5 @@
+<img width="1280" height="640" alt="3" src="https://github.com/user-attachments/assets/b4d8ae25-1411-4183-bd62-67f9f88ca5c6" />
+
 # AI Process Architect — тестовая версия
 
 Прототип для кейса Альфа-Банка на Hack iN Home 2026. Все данные синтетические. Это не продукт банка.
