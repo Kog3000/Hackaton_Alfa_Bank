@@ -58,6 +58,18 @@ def assert_metrics(actual, key):
         assert actual[name] == pytest.approx(value, abs=0.01), name
 
 
+def test_startup_matches_initial_process_and_empty_scenario(p1, s1):
+    response = client.get("/api/startup")
+    assert response.status_code == 200
+    initial = response.json()
+    assert initial["example_id"] == p1["process_id"]
+    assert initial["teaching"] == s1
+    assert initial["meta"] == client.get("/api/meta").json()
+    assert initial["examples"] == client.get("/api/examples").json()
+    assert initial["loaded"] == client.post("/api/process", json=p1).json()
+    assert initial["result"] == run(p1, scenario(p1))
+
+
 def test_p01_import_builds_graph(p1):
     body = client.post("/api/process", json=p1).json()
     assert len(body["process"]["steps"]) == 6
