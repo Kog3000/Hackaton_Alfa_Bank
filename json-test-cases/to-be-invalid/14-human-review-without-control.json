@@ -1,0 +1,12 @@
+{
+  "scenario_id": "14-human-review-without-control",
+  "process_id": "P001",
+  "name": "14-human-review-without-control",
+  "step_overrides": [
+    {
+      "step_id": "s2",
+      "technology": "ocr_llm_human_review",
+      "rationale": "Извлечение полей из документов."
+    }
+  ]
+}

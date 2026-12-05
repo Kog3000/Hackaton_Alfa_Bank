@@ -1,0 +1,19 @@
+{
+  "process_id": "QA-1",
+  "name": "Этап с нулевым временем и без доли ошибок",
+  "description": "Учебный пример; не отражает фактические регламенты банка.",
+  "monthly_volume": 1000,
+  "hourly_cost_rub": 0,
+  "steps": [
+    {
+      "step_id": "qa-1",
+      "name": "Операция 1",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0,
+      "waiting_min": 0,
+      "automation_policy": "allow",
+      "next_steps": []
+    }
+  ]
+}

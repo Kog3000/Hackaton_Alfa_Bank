@@ -1,0 +1,14 @@
+{
+  "scenario_id": "19-manual-waiting-only",
+  "process_id": "P001",
+  "name": "19-manual-waiting-only",
+  "step_overrides": [
+    {
+      "step_id": "s5",
+      "technology": "manual",
+      "rationale": "Решение остаётся за руководителем.",
+      "waiting_min": 110,
+      "waiting_assumption": "Выделенное окно согласования может сократить очередь."
+    }
+  ]
+}

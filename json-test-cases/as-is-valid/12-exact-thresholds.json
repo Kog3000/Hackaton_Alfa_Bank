@@ -1,0 +1,32 @@
+{
+  "process_id": "QA-2",
+  "name": "Значения точно на пороге анализа",
+  "description": "Учебный пример; не отражает фактические регламенты банка.",
+  "monthly_volume": 1000,
+  "hourly_cost_rub": 1200,
+  "steps": [
+    {
+      "step_id": "qa-1",
+      "name": "Операция 1",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 10,
+      "waiting_min": 30,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-2"
+      ],
+      "error_rate": 0.05
+    },
+    {
+      "step_id": "qa-2",
+      "name": "Операция 2",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 50,
+      "waiting_min": 170,
+      "automation_policy": "allow",
+      "next_steps": []
+    }
+  ]
+}

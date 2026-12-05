@@ -1,0 +1,14 @@
+{
+  "scenario_id": "18-zero-factor",
+  "process_id": "P001",
+  "name": "18-zero-factor",
+  "step_overrides": [
+    {
+      "step_id": "s3",
+      "technology": "rules_api",
+      "rationale": "Сверка по фиксированным правилам.",
+      "processing_factor": 0,
+      "processing_assumption": "Граничный тест. Активное время сверки в модели равно нулю."
+    }
+  ]
+}

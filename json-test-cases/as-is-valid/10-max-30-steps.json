@@ -1,0 +1,367 @@
+{
+  "process_id": "QA-30",
+  "name": "Проверка цепочки из 30 этапов",
+  "description": "Учебный пример; не отражает фактические регламенты банка.",
+  "monthly_volume": 1000,
+  "hourly_cost_rub": 1200,
+  "steps": [
+    {
+      "step_id": "qa-1",
+      "name": "Операция 1",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-2"
+      ]
+    },
+    {
+      "step_id": "qa-2",
+      "name": "Операция 2",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-3"
+      ]
+    },
+    {
+      "step_id": "qa-3",
+      "name": "Операция 3",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-4"
+      ]
+    },
+    {
+      "step_id": "qa-4",
+      "name": "Операция 4",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-5"
+      ]
+    },
+    {
+      "step_id": "qa-5",
+      "name": "Операция 5",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-6"
+      ]
+    },
+    {
+      "step_id": "qa-6",
+      "name": "Операция 6",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-7"
+      ]
+    },
+    {
+      "step_id": "qa-7",
+      "name": "Операция 7",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-8"
+      ]
+    },
+    {
+      "step_id": "qa-8",
+      "name": "Операция 8",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-9"
+      ]
+    },
+    {
+      "step_id": "qa-9",
+      "name": "Операция 9",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-10"
+      ]
+    },
+    {
+      "step_id": "qa-10",
+      "name": "Операция 10",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-11"
+      ]
+    },
+    {
+      "step_id": "qa-11",
+      "name": "Операция 11",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-12"
+      ]
+    },
+    {
+      "step_id": "qa-12",
+      "name": "Операция 12",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-13"
+      ]
+    },
+    {
+      "step_id": "qa-13",
+      "name": "Операция 13",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-14"
+      ]
+    },
+    {
+      "step_id": "qa-14",
+      "name": "Операция 14",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-15"
+      ]
+    },
+    {
+      "step_id": "qa-15",
+      "name": "Операция 15",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-16"
+      ]
+    },
+    {
+      "step_id": "qa-16",
+      "name": "Операция 16",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-17"
+      ]
+    },
+    {
+      "step_id": "qa-17",
+      "name": "Операция 17",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-18"
+      ]
+    },
+    {
+      "step_id": "qa-18",
+      "name": "Операция 18",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-19"
+      ]
+    },
+    {
+      "step_id": "qa-19",
+      "name": "Операция 19",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-20"
+      ]
+    },
+    {
+      "step_id": "qa-20",
+      "name": "Операция 20",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-21"
+      ]
+    },
+    {
+      "step_id": "qa-21",
+      "name": "Операция 21",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-22"
+      ]
+    },
+    {
+      "step_id": "qa-22",
+      "name": "Операция 22",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-23"
+      ]
+    },
+    {
+      "step_id": "qa-23",
+      "name": "Операция 23",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-24"
+      ]
+    },
+    {
+      "step_id": "qa-24",
+      "name": "Операция 24",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-25"
+      ]
+    },
+    {
+      "step_id": "qa-25",
+      "name": "Операция 25",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-26"
+      ]
+    },
+    {
+      "step_id": "qa-26",
+      "name": "Операция 26",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-27"
+      ]
+    },
+    {
+      "step_id": "qa-27",
+      "name": "Операция 27",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-28"
+      ]
+    },
+    {
+      "step_id": "qa-28",
+      "name": "Операция 28",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-29"
+      ]
+    },
+    {
+      "step_id": "qa-29",
+      "name": "Операция 29",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": [
+        "qa-30"
+      ]
+    },
+    {
+      "step_id": "qa-30",
+      "name": "Операция 30",
+      "role": "Оператор",
+      "action_type": "data_lookup",
+      "processing_min": 0.25,
+      "waiting_min": 0.5,
+      "automation_policy": "allow",
+      "next_steps": []
+    }
+  ]
+}

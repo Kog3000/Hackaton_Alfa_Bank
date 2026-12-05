@@ -1,0 +1,49 @@
+{
+  "process_id": "SAMPLE",
+  "name": "Образец: обработка обращения клиента",
+  "description": "Синтетический пример формата. Замените этапы и числа своими.",
+  "monthly_volume": 500,
+  "hourly_cost_rub": 1000,
+  "steps": [
+    {
+      "step_id": "s1",
+      "name": "Регистрация обращения",
+      "role": "Оператор",
+      "action_type": "data_entry",
+      "processing_min": 6,
+      "waiting_min": 10,
+      "error_rate": 0.03,
+      "automation_policy": "allow",
+      "next_steps": [
+        "s2"
+      ],
+      "description": "Перенос полей из стандартной формы"
+    },
+    {
+      "step_id": "s2",
+      "name": "Разбор приложенных документов",
+      "role": "Специалист",
+      "action_type": "document_analysis",
+      "processing_min": 15,
+      "waiting_min": 45,
+      "error_rate": 0.07,
+      "automation_policy": "human_review",
+      "next_steps": [
+        "s3"
+      ],
+      "description": "Сканы разных форматов, итог проверяет сотрудник"
+    },
+    {
+      "step_id": "s3",
+      "name": "Согласование ответа",
+      "role": "Руководитель",
+      "action_type": "approval",
+      "processing_min": 5,
+      "waiting_min": 90,
+      "error_rate": 0.01,
+      "automation_policy": "manual_only",
+      "next_steps": [],
+      "description": "Решение принимает только человек"
+    }
+  ]
+}

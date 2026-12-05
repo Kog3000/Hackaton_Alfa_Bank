@@ -1,0 +1,12 @@
+{
+  "scenario_id": "15-manual-step-auto",
+  "process_id": "P001",
+  "name": "15-manual-step-auto",
+  "step_overrides": [
+    {
+      "step_id": "s5",
+      "technology": "rules_api",
+      "rationale": "Попытка автоматизировать согласование."
+    }
+  ]
+}

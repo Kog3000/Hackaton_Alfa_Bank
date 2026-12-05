@@ -1,0 +1,12 @@
+{
+  "scenario_id": "17-other-process",
+  "process_id": "P002",
+  "name": "17-other-process",
+  "step_overrides": [
+    {
+      "step_id": "s3",
+      "technology": "rules_api",
+      "rationale": "Сверка по фиксированным правилам."
+    }
+  ]
+}
