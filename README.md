@@ -1,3 +1,5 @@
+<img width="1920" height="960" alt="Альфа" src="https://github.com/user-attachments/assets/c30798d3-516d-437b-b92f-31c6c906070e" />
+
 # AI Process Architect
 
 Веб-приложение для анализа и оптимизации бизнес-процессов. Проект
