@@ -1,4 +1,4 @@
-<img width="1280" height="640" alt="3" src="https://github.com/user-attachments/assets/de76e4fe-1e86-4063-9341-32b7f99a922e" />
+<img width="2560" height="1280" alt="3" src="https://github.com/user-attachments/assets/52f0bbec-1c54-46e3-af76-3f653bc9aeac" />
 
 # AI Process Architect — тестовая версия
 
