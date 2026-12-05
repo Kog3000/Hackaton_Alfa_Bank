@@ -79,7 +79,7 @@ label input, label select, label textarea { font-weight: 400; font-size: 14px; }
 .panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; }
 .error, .notice { padding: 8px 12px; border-radius: 8px; }
 .error { background: var(--bad-wash); color: var(--bad); }
-.notice { background: var(--accent-wash); }
+.notice { background: #D5EFDC; }
 
 .status-bar { position: fixed; z-index: 20; left: 12px; bottom: max(12px, env(safe-area-inset-bottom)); width: min(560px, 100% - 24px); max-height: 45vh; overflow-y: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; padding: 8px; background: var(--card); border: 1px solid var(--control); border-radius: 12px; box-shadow: 0 8px 24px rgb(28 34 51 / .18); }
 .status-bar p { flex: 1 1 200px; }
