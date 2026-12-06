@@ -98,12 +98,8 @@ export default function App() {
     + "Если сценарий нужен, сначала нажмите «Экспорт сценария».",
   );
 
-  async function open(process: unknown, example = "", teaching: Scenario | null = null) {
-    const ticket = ++requestNumber.current;
-    const loaded = await api.load(process);
+  function showProcess(loaded: Loaded, result: Evaluation, example: string, teaching: Scenario | null) {
     const scenario = emptyScenario(loaded.process);
-    const result = await api.evaluate(loaded.process, scenario);
-    if (ticket !== requestNumber.current) return;
     setSession({ loaded, scenario, result, example, teaching, revision: ++revision.current });
     setSelected(loaded.process.steps[0].step_id);
     setApplied("");
@@ -113,6 +109,15 @@ export default function App() {
     variantNumber.current = 0;
     setError("");
     setNotice(null);
+  }
+
+  async function open(process: unknown, example = "", teaching: Scenario | null = null) {
+    const ticket = ++requestNumber.current;
+    const loaded = await api.load(process);
+    const scenario = emptyScenario(loaded.process);
+    const result = await api.evaluate(loaded.process, scenario);
+    if (ticket !== requestNumber.current) return;
+    showProcess(loaded, result, example, teaching);
   }
 
   async function openExample(id: string) {
@@ -130,10 +135,10 @@ export default function App() {
   async function start() {
     setError("");
     try {
-      const [nextMeta, list] = await Promise.all([api.meta(), api.examples()]);
-      setMeta(nextMeta);
-      setExamples(list);
-      await openExample("P001");
+      const initial = await api.startup();
+      setMeta(initial.meta);
+      setExamples(initial.examples);
+      showProcess(initial.loaded, initial.result, initial.example_id, initial.teaching);
     } catch (reason) {
       setError((reason as Error).message);
     }

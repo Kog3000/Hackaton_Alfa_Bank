@@ -1,5 +1,14 @@
 import type { Evaluation, Loaded, Meta, Process, Scenario } from "./types";
 
+type Startup = {
+  meta: Meta;
+  examples: { id: string; name: string }[];
+  example_id: string;
+  loaded: Loaded;
+  result: Evaluation;
+  teaching: Scenario | null;
+};
+
 async function request(url: string, body?: unknown): Promise<Response> {
   let response: Response;
   try {
@@ -21,8 +30,7 @@ async function request(url: string, body?: unknown): Promise<Response> {
 const json = <T,>(url: string, body?: unknown) => request(url, body).then(response => response.json() as Promise<T>);
 
 export const api = {
-  meta: () => json<Meta>("/api/meta"),
-  examples: () => json<{ id: string; name: string }[]>("/api/examples"),
+  startup: () => json<Startup>("/api/startup"),
   example: (id: string) => json<{ process: Process; scenario: Scenario | null }>(`/api/examples/${id}`),
   load: (process: unknown) => json<Loaded>("/api/process", process),
   evaluate: (process: Process, scenario: unknown) => json<Evaluation>("/api/evaluate", { process, scenario }),

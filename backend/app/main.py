@@ -6,6 +6,7 @@ from typing import Any
 
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
@@ -21,6 +22,7 @@ DIST = ROOT.parent / "frontend" / "dist"
 EXAMPLES = ("P001", "P002", "P003")
 
 app = FastAPI(title="AI Process Architect")
+app.add_middleware(GZipMiddleware, minimum_size=1024)
 
 
 @app.exception_handler(InputError)
@@ -91,18 +93,40 @@ def example(example_id: str):
     return {"process": _read(f"{example_id}.json"), "scenario": scenario}
 
 
-@app.post("/api/process", openapi_extra=JSON_BODY_DOCS)
-def load_process(process: Any = Depends(_json_body)):
+def _describe_process(process):
     validate_process(process)
     return {"process": process, "edges": edges(process), "analysis": analyze(process)}
+
+
+def _evaluate(process, scenario):
+    result = evaluate(process, scenario)
+    result["mermaid"] = to_mermaid(process, result["steps"])
+    return result
+
+
+@app.get("/api/startup")
+def startup():
+    initial = example(EXAMPLES[0])
+    process = initial["process"]
+    return {
+        "meta": meta(),
+        "examples": examples(),
+        "example_id": EXAMPLES[0],
+        "loaded": _describe_process(process),
+        "result": _evaluate(process, {"step_overrides": []}),
+        "teaching": initial["scenario"],
+    }
+
+
+@app.post("/api/process", openapi_extra=JSON_BODY_DOCS)
+def load_process(process: Any = Depends(_json_body)):
+    return _describe_process(process)
 
 
 @app.post("/api/evaluate", openapi_extra=JSON_BODY_DOCS)
 def evaluate_scenario(body: Any = Depends(_json_body)):
     process, scenario = _checked_pair(body)
-    result = evaluate(process, scenario)
-    result["mermaid"] = to_mermaid(process, result["steps"])
-    return result
+    return _evaluate(process, scenario)
 
 
 @app.post("/api/report", response_class=PlainTextResponse, openapi_extra=JSON_BODY_DOCS)
